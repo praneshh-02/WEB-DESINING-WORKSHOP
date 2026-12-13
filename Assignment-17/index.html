@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Form validation</title>
+</head>
+<body>
+<form action="submit.php" method="post">
+<p>
+<input name="name" aria-label="Full name" placeholder="Full name" required>
+</p>
+<p>
+<input type="email" name="email" aria-label="Email" placeholder="you@college.edu" required>
+</p>
+<p>
+<input type="tel" name="mobile" aria-label="Mobile" placeholder="10-digit mobile" pattern="[0-9]{10}" title="Enter exactly 10 digits" required>
+</p>
+<p>
+<input type="password" name="password" aria-label="Password" placeholder="Min 6 characters" minlength="6" required>
+</p>
+<p>
+<input type="number" name="age" aria-label="Age" placeholder="Age" min="17" max="30" required>
+</p>
+<button>Register</button>
+</form>
+</body>
+</html>
