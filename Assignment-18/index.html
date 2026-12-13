@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student admission mini project</title>
+</head>
+<body>
+<header style="background:#202070;color:white;text-align:center;padding:15px">
+<h1>ABC College Admission 2026</h1>
+</header>
+<main style="max-width:550px;margin:auto">
+<h2>Courses and Fees</h2>
+<table border="1" cellpadding="6" style="width:100%;border-collapse:collapse">
+<caption>Available Courses</caption>
+<tr style="background:#e8e8f4">
+<th>Course</th>
+<th>Seats</th>
+<th>Fees</th>
+</tr>
+<tr>
+<td>B.Tech CSE</td>
+<td>120</td>
+<td>₹90,000</td>
+</tr>
+<tr>
+<td>BCA</td>
+<td>60</td>
+<td>₹45,000</td>
+</tr>
+</table>
+<form onsubmit="event.preventDefault();alert('Demo application submitted')">
+<fieldset>
+<legend>Application Form</legend>
+<p>
+<label>Name:<br>
+<input name="name" required>
+</label>
+</p>
+<p>
+<label>Email:<br>
+<input type="email" name="email" required>
+</label>
+</p>
+<p>
+<label>Course:<br>
+<select name="course">
+<option>B.Tech CSE</option>
+<option>BCA</option>
+</select>
+</label>
+</p>
+<p>
+<label>Statement:<br>
+<textarea name="statement" rows="4" style="width:90%" required>
+</textarea>
+</label>
+</p>
+<button>Apply</button>
+</fieldset>
+</form>
+</main>
+<footer style="background:#202070;color:white;text-align:center;padding:10px;margin-top:12px">&copy; 2026 ABC College</footer>
+</body>
+</html>
