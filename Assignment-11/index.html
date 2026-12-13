@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accessibility</title>
+</head>
+<body>
+<a href="#main">Skip to main content</a>
+<nav aria-label="Main navigation">
+<a href="#main">Home</a> <a href="#help">Help</a>
+</nav>
+<main id="main">
+<h1>Accessible Page</h1>
+<img src="https://placehold.co/220x30?text=College" alt="College banner">
+<button aria-label="Close" onclick="this.previousElementSibling.hidden=true;this.hidden=true">X</button>
+<p>
+<label for="search">Search:</label> <input id="search" type="search">
+</p>
+<p id="help">Use the search box to find information.</p>
+</main>
+</body>
+</html>
