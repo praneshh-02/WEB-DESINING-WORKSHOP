@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hotel Room Booking</title>
+</head>
+<body>
+<center>
+    <h1>Hotel Room Booking Form</h1>
+    <form onsubmit="event.preventDefault(); alert('Demo booking completed');">
+        <label>Full Name: <input type="text" name="name" required></label><br><br>
+        <label>Email: <input type="email" name="email" required></label><br><br>
+        <label>Phone: <input type="tel" name="phone" required></label><br><br>
+        <label>Check-in Date: <input type="date" name="checkin"></label><br><br>
+        <label>Check-out Date: <input type="date" name="checkout"></label><br><br>
+        <label>Room Type:
+            <select name="room">
+                <option>Single Room</option>
+                <option>Double Room</option>
+                <option>Deluxe Room</option>
+                <option>Suite</option>
+            </select>
+        </label><br><br>
+        <label>Number of Guests: <input type="number" name="guests" min="1" max="10"></label><br><br>
+        <label>Special Requests:<br><textarea name="requests" rows="4" cols="30"></textarea></label><br><br>
+        <button type="submit">Book Now</button>
+        <button type="reset">Reset Form</button>
+    </form>
+</center>
+</body>
+</html>
